@@ -21,4 +21,6 @@ fun main() {
         index = delta
     }
     println(distance)
+
+    //TODO Part 2
 }

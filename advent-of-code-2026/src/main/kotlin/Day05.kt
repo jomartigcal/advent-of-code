@@ -32,6 +32,8 @@ fun main() {
         }
     }
     println(results.sum())
+
+    //TODO Part 2
 }
 
 private fun getStartCommands(commands: List<String>): List<String> {

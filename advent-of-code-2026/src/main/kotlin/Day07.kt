@@ -44,13 +44,16 @@ fun main() {
         }
 
         if (location.between != null) {
-            val loc1 = locate(locations.find { it.name == location.between.first }!!)
-            val loc2 = locate(locations.find { it.name == location.between.second }!!)
-             return (loc1.first + loc2.first) / 2 to (loc1.second + loc2.second) / 2
+            val loc1 = locate(locations.find { it.name == location.between.first }
+                ?: throw IllegalArgumentException("No location found"))
+            val loc2 = locate(locations.find { it.name == location.between.second }
+                ?: throw IllegalArgumentException("No location found"))
+            return (loc1.first + loc2.first) / 2 to (loc1.second + loc2.second) / 2
         }
 
         if (location.delta != null) {
-            val locX = locate(locations.find { it.name == location.delta.third }!!)
+            val locX = locate(locations.find { it.name == location.delta.third }
+                ?: throw IllegalArgumentException("No location found"))
             return locX.first + location.delta.first to locX.second + location.delta.second
         }
 
