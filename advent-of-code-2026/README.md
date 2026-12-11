@@ -10,3 +10,4 @@ Solutions for [Advent of Code 2026](https://adventofcode.com/2025)
 | 05  | [Rhythmic Factory](https://adventofcode.com/2026/day/5)           | [Solution](src/main/kotlin/Day05.kt) |
 | 07  | [Lava Flows](https://adventofcode.com/2026/day/7)           | [Solution](src/main/kotlin/Day07.kt) |
 | 08  | [Word Pass](https://adventofcode.com/2026/day/8)           | [Solution](src/main/kotlin/Day08.kt) |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11)           | [Solution](src/main/kotlin/Day11.kt) |
